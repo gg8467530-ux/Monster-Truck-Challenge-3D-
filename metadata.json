@@ -1,0 +1,6 @@
+{
+  "name": "Monster Truck Challenge 3D",
+  "description": "Day 1 foundation and premium landscape main menu for Monster Truck Challenge 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
